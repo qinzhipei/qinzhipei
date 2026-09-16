@@ -11,7 +11,7 @@
 -  How to reach me: **zhipeiqin17@gmail.com**
 
 -  My resume: https://drive.google.com/file/d/1LkPZ4K0iaTkTVdrGzyw3lf06FP0IhcCa/view?usp=sharing <br>
-   My personal website: https://6crouxnddf7xm.ok.kimi.link/
+   My personal website: ZhipeiQin.github.io
 
 -  **Other things about me:**<br>
    46 countries Traveled. Next travel plan is Greece. <br>
