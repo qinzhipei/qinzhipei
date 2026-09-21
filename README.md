@@ -6,8 +6,6 @@
 -  My last master's thesis at Leiden University is about **Graph Neural Network (Graph Attention Network): [The publication of my Master's Project: Graph Neural Network](https://theses.liacs.nl/pdf/2024-2025-QinZZhipei.pdf).** I'm working on publishing it. My first master's thesis at the University of Manchester is about dimensionality reduction of data in high-dimensional space (t-SNE). Now it seems like a toy project...
 
 
--  I’m currently learning Cloud Archetiect: Azure, AWS; LLM Development: LangChain, RAG, Vector Database, SFT, LoFA.
-
 -  How to reach me: **zhipeiqin17@gmail.com**
 
 -  My resume: https://drive.google.com/file/d/1LkPZ4K0iaTkTVdrGzyw3lf06FP0IhcCa/view?usp=sharing <br>
